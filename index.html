@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Restaurante Realeza — Cardápio Digital</title>
+    <meta name="description" content="Restaurante Realeza — Sabores dignos de um rei. Cardápio digital minimalista com identidade dourado + preto." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <meta name="theme-color" content="#0A0A0A" />
+    <link rel="icon" href="assets/logo-realeza.svg" type="image/svg+xml" />
+    <script defer src="assets/script.js"></script>
+  </head>
+  <body>
+    <header class="site-header reveal">
+      <div class="container header-inner">
+        <a href="#home" class="brand" aria-label="Página inicial">
+          <img src="assets/logo-realeza.svg" alt="Logo Restaurante Realeza" class="brand-mark" />
+          <span class="brand-name">Restaurante Realeza</span>
+        </a>
+        <nav class="site-nav">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#cardapio" class="nav-link">Cardápio</a>
+          <a href="#contato" class="nav-link">Contato</a>
+        </nav>
+        <button id="themeToggle" class="theme-toggle" aria-label="Alternar tema" title="Alternar tema"></button>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <img class="hero-image" src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1920&auto=format&fit=crop" alt="Prato premium em fundo escuro" />
+        <div class="hero-overlay">
+          <h1 class="hero-title reveal">Restaurante Realeza</h1>
+          <p class="hero-subtitle reveal">Sabores dignos de um rei.</p>
+          <a href="#cardapio" class="btn btn-gold reveal">Ver Cardápio</a>
+        </div>
+      </section>
+
+      <section id="cardapio" class="menu-section">
+        <div class="container">
+          <h2 class="section-title reveal">Cardápio Digital</h2>
+
+          <div class="menu-group">
+            <h3 class="group-title reveal">Entradas</h3>
+            <div class="cards">
+              <article class="card reveal">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?q=80&w=1600&auto=format&fit=crop" alt="Carpaccio premium" class="card-image" />
+                <div class="card-body">
+                  <h4 class="card-title">Carpaccio de Filé</h4>
+                  <p class="card-desc">Lâminas finas, rúcula, parmesão e azeite trufado.</p>
+                  <span class="card-price">R$ 68</span>
+                </div>
+              </article>
+              <article class="card reveal">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1521389508051-d7ffb5dc8bbf?q=80&w=1600&auto=format&fit=crop" alt="Bruschetta premium" class="card-image" />
+                <div class="card-body">
+                  <h4 class="card-title">Bruschetta Realeza</h4>
+                  <p class="card-desc">Pão artesanal, tomates confit, manjericão e burrata.</p>
+                  <span class="card-price">R$ 42</span>
+                </div>
+              </article>
+              <article class="card reveal">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1550617931-e17a7b70c0e6?q=80&w=1600&auto=format&fit=crop" alt="Ostras frescas com limão" class="card-image" />
+                <div class="card-body">
+                  <h4 class="card-title">Ostras Frescas</h4>
+                  <p class="card-desc">Servidas com limão siciliano e mignonette.</p>
+                  <span class="card-price">R$ 74</span>
+                </div>
+              </article>
+              <article class="card reveal">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?q=80&w=1600&auto=format&fit=crop" alt="Salada Caesar premium" class="card-image" />
+                <div class="card-body">
+                  <h4 class="card-title">Salada Caesar Real</h4>
+                  <p class="card-desc">Alface romana, frango grelhado e crocantes de pão.</p>
+                  <span class="card-price">R$ 48</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="menu-group">
+            <h3 class="group-title reveal">Pratos Principais</h3>
+            <div class="cards">
+              <article class="card reveal">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1604908554015-9eb46ede37d2?q=80&w=1600&auto=format&fit=crop" alt="Filé mignon" class="card-image" />
+                <div class="card-body">
+                  <h4 class="card-title">Filé Mignon Imperial</h4>
+                  <p class="card-desc">Molho de vinho tinto, purê aveludado e legumes glaceados.</p>
+                  <span class="card-price">R$ 128</span>
+                </div>
+              </article>
+              <article class="card reveal">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1495197359483-d092478c170a?q=80&w=1600&auto=format&fit=crop" alt="Risoto de trufas" class="card-image" />
+                <div class="card-body">
+                  <h4 class="card-title">Risoto de Trufas</h4>
+                  <p class="card-desc">Arborio, fonduta de parmesão e lâminas de trufa.</p>
+                  <span class="card-price">R$ 116</span>
+                </div>
+              </article>
+              <article class="card reveal">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1600&auto=format&fit=crop" alt="Salmão ao molho de limão" class="card-image" />
+                <div class="card-body">
+                  <h4 class="card-title">Salmão ao Limão Siciliano</h4>
+                  <p class="card-desc">Salmão grelhado, molho cítrico e aspargos.</p>
+                  <span class="card-price">R$ 124</span>
+                </div>
+              </article>
+              <article class="card reveal">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1525755662778-989d0524087e?q=80&w=1600&auto=format&fit=crop" alt="Ravioli de ricota e espinafre" class="card-image" />
+                <div class="card-body">
+                  <h4 class="card-title">Ravioli Recheado</h4>
+                  <p class="card-desc">Ricota, espinafre e manteiga de sálvia.</p>
+                  <span class="card-price">R$ 98</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="menu-group">
+            <h3 class="group-title reveal">Sobremesas</h3>
+            <div class="cards">
+              <article class="card reveal">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1541782814452-7b69491a2158?q=80&w=1600&auto=format&fit=crop" alt="Tarte de chocolate" class="card-image" />
+                <div class="card-body">
+                  <h4 class="card-title">Tarte de Chocolate Belga</h4>
+                  <p class="card-desc">Ganache intensa, praliné e flor de sal.</p>
+                  <span class="card-price">R$ 44</span>
+                </div>
+              </article>
+              <article class="card reveal">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1600&auto=format&fit=crop" alt="Cheesecake" class="card-image" />
+                <div class="card-body">
+                  <h4 class="card-title">Cheesecake Real</h4>
+                  <p class="card-desc">Coulis de frutas vermelhas e base crocante.</p>
+                  <span class="card-price">R$ 38</span>
+                </div>
+              </article>
+              <article class="card reveal">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1475856031440-16d3e1565dda?q=80&w=1600&auto=format&fit=crop" alt="Tiramisù clássico" class="card-image" />
+                <div class="card-body">
+                  <h4 class="card-title">Tiramisù Clássico</h4>
+                  <p class="card-desc">Camadas de mascarpone, café e cacau.</p>
+                  <span class="card-price">R$ 36</span>
+                </div>
+              </article>
+              <article class="card reveal">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1461009209120-22b81758ef54?q=80&w=1600&auto=format&fit=crop" alt="Panna cotta com maracujá" class="card-image" />
+                <div class="card-body">
+                  <h4 class="card-title">Panna Cotta</h4>
+                  <p class="card-desc">Baunilha e calda fresca de maracujá.</p>
+                  <span class="card-price">R$ 34</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="menu-group">
+            <h3 class="group-title reveal">Bebidas</h3>
+            <div class="cards">
+              <article class="card reveal">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1510627498534-cf7e9002facc?q=80&w=1600&auto=format&fit=crop" alt="Vinho tinto" class="card-image" />
+                <div class="card-body">
+                  <h4 class="card-title">Vinho Tinto Seleção</h4>
+                  <p class="card-desc">Rótulos sazonais da adega Realeza.</p>
+                  <span class="card-price">Taça R$ 32</span>
+                </div>
+              </article>
+              <article class="card reveal">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1461988091159-192b6df7056b?q=80&w=1600&auto=format&fit=crop" alt="Espresso" class="card-image" />
+                <div class="card-body">
+                  <h4 class="card-title">Espresso Clássico</h4>
+                  <p class="card-desc">Blend exclusivo, extração precisa.</p>
+                  <span class="card-price">R$ 12</span>
+                </div>
+              </article>
+              <article class="card reveal">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=1600&auto=format&fit=crop" alt="Negroni clássico" class="card-image" />
+                <div class="card-body">
+                  <h4 class="card-title">Negroni Clássico</h4>
+                  <p class="card-desc">Gin, Campari e vermute doce.</p>
+                  <span class="card-price">R$ 36</span>
+                </div>
+              </article>
+              <article class="card reveal">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1519885217264-44c35b7d0ea3?q=80&w=1600&auto=format&fit=crop" alt="Taça de champagne" class="card-image" />
+                <div class="card-body">
+                  <h4 class="card-title">Champagne Brut</h4>
+                  <p class="card-desc">Seleção especial para celebrações.</p>
+                  <span class="card-price">Taça R$ 58</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-whatsapp reveal">
+        <div class="container">
+          <a id="whatsappBtn" class="btn btn-gold btn-large" target="_blank" rel="noopener" data-phone="" aria-label="Pedir pelo WhatsApp">
+            📞 Pedir pelo WhatsApp
+          </a>
+        </div>
+      </section>
+
+      <section id="contato" class="contato">
+        <div class="container">
+          <h2 class="section-title reveal">Contato</h2>
+          <div class="contato-grid">
+            <div class="contato-item reveal">
+              <h3 class="contato-title">Endereço</h3>
+              <p class="contato-text">Av. Luxo 123, Bairro Nobre, Cidade</p>
+              <a class="link-gold" href="https://maps.google.com" target="_blank" rel="noopener">Ver mapa</a>
+            </div>
+            <div class="contato-item reveal">
+              <h3 class="contato-title">Horários</h3>
+              <p class="contato-text">Ter–Dom: 12h–23h | Seg: fechado</p>
+            </div>
+            <div class="contato-item reveal">
+              <h3 class="contato-title">Redes</h3>
+              <div class="socials">
+                <a href="#" class="social" aria-label="Instagram">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+                </a>
+                <a href="#" class="social" aria-label="Facebook">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 8h2V5h-2c-1.7 0-3 1.3-3 3v2H9v3h3v6h3v-6h2.2l.8-3H15V8z"/></svg>
+                </a>
+                <a href="#" class="social" aria-label="WhatsApp">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 12a8 8 0 1 1-14.8 4.1L4 21l4.9-1.3A8 8 0 1 1 20 12z"/><path d="M8.5 9.5c1.5 3 4 4.5 6 5l1.5-1.2c.3-.2.6-.7.4-1.1l-.7-1.6c-.2-.4-.7-.5-1.1-.3l-1.2.6c-.9-.3-1.7-.9-2.3-1.7l.6-1.2c.2-.4.1-.9-.3-1.1l-1.6-.7c-.4-.2-.9.1-1.1.4l-1.2 1.5z"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-line"></div>
+        <p class="footer-copy">© Restaurante Realeza</p>
+        <div class="footer-socials">
+          <a href="#" class="social" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+          </a>
+          <a href="#" class="social" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 8h2V5h-2c-1.7 0-3 1.3-3 3v2H9v3h3v6h3v-6h2.2l.8-3H15V8z"/></svg>
+          </a>
+          <a href="#" class="social" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 12a8 8 0 1 1-14.8 4.1L4 21l4.9-1.3A8 8 0 1 1 20 12z"/><path d="M8.5 9.5c1.5 3 4 4.5 6 5l1.5-1.2c.3-.2.6-.7.4-1.1l-.7-1.6c-.2-.4-.7-.5-1.1-.3l-1.2.6c-.9-.3-1.7-.9-2.3-1.7l.6-1.2c.2-.4.1-.9-.3-1.1l-1.6-.7c-.4-.2-.9.1-1.1.4l-1.2 1.5z"/></svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+  </body>
+  </html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Restaurante Realeza - Sabores dignos de um rei. Cardápio digital minimalista com design luxuoso em dourado e preto." />
+  <title>Restaurante Realeza</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="theme-dark">
+  <header class="header container">
+    <div class="logo" aria-label="Logo Restaurante Realeza">
+      <span class="logo-mark" aria-hidden="true">♛</span>
+      <span class="logo-text">Restaurante Realeza</span>
+    </div>
+
+    <nav class="nav" aria-label="Navegação principal">
+      <button class="nav-toggle" aria-label="Abrir menu">☰</button>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#cardapio">Cardápio</a></li>
+        <li><a class="nav-link" href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+
+    <div class="actions">
+      <button id="themeToggle" class="btn btn-ghost" aria-label="Alternar tema">◐</button>
+      <a href="#cardapio" class="btn btn-gold">Ver Cardápio</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero container">
+      <div class="hero-content" data-anim="fade-up">
+        <h1 class="hero-title">Restaurante Realeza</h1>
+        <p class="hero-subtitle">Sabores dignos de um rei.</p>
+        <div class="hero-cta">
+          <a href="#cardapio" class="btn btn-gold btn-lg">Ver Cardápio</a>
+          <a class="btn btn-outline" id="whatsappHero" href="#">Pedir pelo WhatsApp</a>
+        </div>
+      </div>
+      <div class="hero-media" data-anim="fade-in">
+        <picture>
+          <source srcset="assets/images/hero.jpg" type="image/jpeg" />
+          <img src="assets/images/hero.jpg" alt="Prato premium do Restaurante Realeza" loading="eager" />
+        </picture>
+      </div>
+    </section>
+
+    <!-- Cardápio -->
+    <section id="cardapio" class="menu container">
+      <header class="section-header" data-anim="fade-up">
+        <h2>Cardápio</h2>
+        <p>Seleção exclusiva de pratos, entradas e bebidas.</p>
+      </header>
+
+      <div class="menu-groups">
+        <!-- Entradas -->
+        <article class="menu-group" data-anim="slide-up">
+          <h3 class="group-title">Entradas</h3>
+          <div class="cards">
+            <div class="card">
+              <img src="assets/images/entrada-1.jpg" alt="Bruschetta de cogumelos trufados" />
+              <div class="card-body">
+                <div class="card-head">
+                  <h4 class="item-name">Bruschetta de Cogumelos Trufados</h4>
+                  <span class="price">R$ 38</span>
+                </div>
+                <p class="desc">Pão rústico, cogumelos salteados, azeite trufado e parmesão.</p>
+              </div>
+            </div>
+            <div class="card">
+              <img src="assets/images/entrada-2.jpg" alt="Carpaccio clássico" />
+              <div class="card-body">
+                <div class="card-head">
+                  <h4 class="item-name">Carpaccio Clássico</h4>
+                  <span class="price">R$ 49</span>
+                </div>
+                <p class="desc">Lâminas de filé mignon, molho de alcaparras e lascas de grana padano.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Pratos Principais -->
+        <article class="menu-group" data-anim="slide-up">
+          <h3 class="group-title">Pratos Principais</h3>
+          <div class="cards">
+            <div class="card">
+              <img src="assets/images/prato-1.jpg" alt="Risoto de açafrão com camarões" />
+              <div class="card-body">
+                <div class="card-head">
+                  <h4 class="item-name">Risoto de Açafrão com Camarões</h4>
+                  <span class="price">R$ 98</span>
+                </div>
+                <p class="desc">Cremoso, com caldo artesanal e camarões grelhados ao limão siciliano.</p>
+              </div>
+            </div>
+            <div class="card">
+              <img src="assets/images/prato-2.jpg" alt="Filé ao molho de vinho" />
+              <div class="card-body">
+                <div class="card-head">
+                  <h4 class="item-name">Filé Mignon ao Molho de Vinho</h4>
+                  <span class="price">R$ 112</span>
+                </div>
+                <p class="desc">Acompanha purê de batata trufado e legumes ao vapor.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Sobremesas -->
+        <article class="menu-group" data-anim="slide-up">
+          <h3 class="group-title">Sobremesas</h3>
+          <div class="cards">
+            <div class="card">
+              <img src="assets/images/sobremesa-1.jpg" alt="Cheesecake de frutas vermelhas" />
+              <div class="card-body">
+                <div class="card-head">
+                  <h4 class="item-name">Cheesecake de Frutas Vermelhas</h4>
+                  <span class="price">R$ 34</span>
+                </div>
+                <p class="desc">Base crocante e creme leve, finalizada com calda artesanal.</p>
+              </div>
+            </div>
+            <div class="card">
+              <img src="assets/images/sobremesa-2.jpg" alt="Petit gâteau" />
+              <div class="card-body">
+                <div class="card-head">
+                  <h4 class="item-name">Petit Gâteau</h4>
+                  <span class="price">R$ 36</span>
+                </div>
+                <p class="desc">Chocolate belga com sorvete de creme e toque de flor de sal.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Bebidas -->
+        <article class="menu-group" data-anim="slide-up">
+          <h3 class="group-title">Bebidas</h3>
+          <div class="cards">
+            <div class="card">
+              <img src="assets/images/bebida-1.jpg" alt="Gin tônica" />
+              <div class="card-body">
+                <div class="card-head">
+                  <h4 class="item-name">Gin Tônica Cítrico</h4>
+                  <span class="price">R$ 32</span>
+                </div>
+                <p class="desc">Infusão de zimbro, toque de toranja e alecrim fresco.</p>
+              </div>
+            </div>
+            <div class="card">
+              <img src="assets/images/bebida-2.jpg" alt="Vinho tinto" />
+              <div class="card-body">
+                <div class="card-head">
+                  <h4 class="item-name">Taça de Vinho Tinto</h4>
+                  <span class="price">R$ 39</span>
+                </div>
+                <p class="desc">Seleção da casa com rótulos premiados.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="cta-order" data-anim="fade-up">
+        <a id="whatsappMenu" class="btn btn-gold btn-xl" href="#">📞 Pedir pelo WhatsApp</a>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="contact container">
+      <header class="section-header" data-anim="fade-up">
+        <h2>Contato</h2>
+        <p>Estamos prontos para recebê-lo.</p>
+      </header>
+
+      <div class="contact-grid">
+        <div class="contact-info" data-anim="slide-up">
+          <h3 class="contact-title">Informações</h3>
+          <ul class="contact-list">
+            <li><span class="label">Endereço:</span> Av. das Nações, 123 - Centro</li>
+            <li><span class="label">Horários:</span> Seg a Sáb - 12h às 23h | Dom - 12h às 18h</li>
+            <li><span class="label">Telefone:</span> (11) 99999-9999</li>
+          </ul>
+
+          <div class="social">
+            <a href="#" aria-label="Instagram" class="social-link" title="Instagram" rel="noopener">⬤</a>
+            <a href="#" aria-label="Facebook" class="social-link" title="Facebook" rel="noopener">⬤</a>
+            <a href="#" aria-label="TikTok" class="social-link" title="TikTok" rel="noopener">⬤</a>
+          </div>
+        </div>
+
+        <div class="contact-map" data-anim="fade-in" aria-label="Mapa de localização">
+          <iframe title="Localização - Restaurante Realeza" src="https://www.openstreetmap.org/export/embed.html?bbox=-46.635%2C-23.55%2C-46.62%2C-23.54&amp;layer=mapnik" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-mark">♛</span>
+        <span class="logo-text">Restaurante Realeza</span>
+      </div>
+      <div class="footer-copy">© <span id="year"></span> Restaurante Realeza. Todos os direitos reservados.</div>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
